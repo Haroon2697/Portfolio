@@ -1,6 +1,6 @@
 # Haroon Aziz — Portfolio
 
-### [View Portfolio →](https://haroon2697.github.io/portfolio/)
+### [View Portfolio →](https://haroon2697.github.io/Portfolio/)
 
 Software engineer portfolio: chatbots, AI agents and full-stack apps.
 A single self-contained `index.html` (HTML, CSS and vanilla JavaScript, no build step).
